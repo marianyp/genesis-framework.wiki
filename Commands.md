@@ -1,6 +1,6 @@
 ## Instructions
 
-`/instructions reset` | Restarts the in-game guide that initially displays.
+`/instructions restart` | Restarts the in-game guide that initially displays.
 
 `/instructions skip` | Skips the in-game guide that initially displays.
 
