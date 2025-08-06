@@ -1,3 +1,10 @@
-Welcome to the Genesis-Framework wiki!
+# Welcome to the Genesis Framework wiki!
 
-Under Construction 🚧 See [Genesis Wiki](https://github.com/marianyp/Genesis/wiki/Datapacks) in the meantime.
+**Table of Contents**:
+
+* [Commands](https://github.com/marianyp/genesis-framework/wiki/Commands)
+* [Configuration](https://github.com/marianyp/genesis-framework/wiki/Configuration)
+* [Datapacks](https://github.com/marianyp/genesis-framework/wiki/Datapacks)
+* [Miscellaneous](https://github.com/marianyp/genesis-framework/wiki/Miscellaneous-Changes)
+* [Mod Development](https://github.com/marianyp/genesis-framework/wiki/Mod-Development)
+* [Shared Ages](https://github.com/marianyp/genesis-framework/wiki/Shared-Ages)
