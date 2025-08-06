@@ -25,6 +25,8 @@ For example, `-Dfabric-api.datagen.modid=yourmodid`
 
 ## Data Generation
 
+**Before getting into data generation, it is recommended that you review the data structure for ages and instructions. For more information, please see the [Datapacks page](https://github.com/marianyp/genesis-framework/wiki/Datapacks).**
+
 Genesis Framework provides two data providers, `AgeProvider` and `InstructionProvider`. Assuming you have data generation setup in your project (for more information, view the [Fabric Wiki](https://wiki.fabricmc.net/tutorial:datagen_setup)), you can use these providers to create ages and instructions in your mod. 
 
 ### Ages
