@@ -54,6 +54,8 @@ To define an age JSON within your datapack, create the directory `data/your_data
 }
 ```
 
+For more examples, please see [the Genesis mod's](https://www.curseforge.com/minecraft/mc-mods/genesis-official) age [data files](https://github.com/marianyp/Genesis/tree/main/src/main/generated/data/genesis/age).
+
 # Instructions
 
 <img width="656" height="128" alt="image" src="https://github.com/user-attachments/assets/790a4d6a-4e0f-4c11-a548-ab6ca614184d" />
@@ -106,6 +108,8 @@ To define an instruction JSON within your datapack, create the directory `data/y
   ]
 }
 ```
+
+For more examples, please see [the Genesis mod's](https://www.curseforge.com/minecraft/mc-mods/genesis-official) instruction [data files](https://github.com/marianyp/Genesis/tree/main/src/main/generated/data/genesis/instruction).
 
 # Removing Ages/Instructions
 
