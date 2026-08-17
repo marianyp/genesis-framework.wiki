@@ -4,7 +4,7 @@ Everything in Genesis Framework is data-driven. It's important to note that Age 
 
 As mentioned, Ages are wrappers for Advancements. The primary difference between an Advancement and an Age is that Ages lock things like items/blocks/dimensions, and to gain access to them, you must first complete the Age.
 
-To define an age JSON within your datapack, create the directory `data/your_datapack_namespace/age`. This folder is where your age definitions will live. The age definitions themselves can be named anything.
+To define an age JSON within your datapack, create the directory `data/your_datapack_namespace/genesisframework/age`. This folder is where your age definitions will live. The age definitions themselves can be named whatever you like.
 
 ### Age definition
 
@@ -54,15 +54,15 @@ To define an age JSON within your datapack, create the directory `data/your_data
 }
 ```
 
-For more examples, please see [the Genesis mod's](https://www.curseforge.com/minecraft/mc-mods/genesis-official) age [data files](https://github.com/marianyp/Genesis/tree/main/src/main/generated/data/genesis/age).
+For more examples, please see [the Genesis mod's](https://www.curseforge.com/minecraft/mc-mods/genesis-official) age [data files](https://github.com/marianyp/Genesis/tree/26.2/src/main/generated/data/genesis/genesisframework/age).
 
 # Instructions
 
 <img width="656" height="128" alt="image" src="https://github.com/user-attachments/assets/790a4d6a-4e0f-4c11-a548-ab6ca614184d" />
 
-As mentioned, Instructions are wrappers for Advancements. The primary difference between an Advancement and an Instruction is that Instructions are constantly displayed on the player's screen until they are completed. This is useful for teaching players how to use new mechanics in your mod/modpack/datapack. They are very similar to vanilla Minecraft's [Tutorial hints](https://minecraft.wiki/w/Tutorial_hints).
+As mentioned, Instructions are wrappers for Advancements. The primary difference between an Advancement and an Instruction is that Instructions are constantly displayed on the player's screen until they are completed. This is useful for teaching players how to use new mechanics in your mod/modpack/datapack. They are very similar to the [Tutorial hints](https://minecraft.wiki/w/Tutorial_hints) in vanilla Minecraft.
 
-To define an instruction JSON within your datapack, create the directory `data/your_datapack_namespace/instruction`. This folder is where your instruction definitions will live. The instruction definitions themselves can be named anything.
+To define an instruction JSON within your datapack, create the directory `data/your_datapack_namespace/genesisframework/instruction`. This folder is where your instruction definitions will live. The instruction definitions themselves can be named whatever you like.
 
 ### Instruction definition
 
@@ -109,7 +109,7 @@ To define an instruction JSON within your datapack, create the directory `data/y
 }
 ```
 
-For more examples, please see [the Genesis mod's](https://www.curseforge.com/minecraft/mc-mods/genesis-official) instruction [data files](https://github.com/marianyp/Genesis/tree/main/src/main/generated/data/genesis/instruction).
+For more examples, please see [the Genesis mod's](https://www.curseforge.com/minecraft/mc-mods/genesis-official) instruction [data files](https://github.com/marianyp/Genesis/tree/26.2/src/main/generated/data/genesis/genesisframework/instruction).
 
 # Removing Ages/Instructions
 
