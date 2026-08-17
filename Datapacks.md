@@ -113,6 +113,6 @@ For more examples, please see [the Genesis mod's](https://www.curseforge.com/min
 
 # Removing Ages/Instructions
 
-If you find yourself wanting to remove an age or instruction that another mod/datapack adds, simply overwrite the age/instruction.
+If you find yourself wanting to remove an age or instruction added by another mod/datapack, simply overwrite the age/instruction with an empty file.
 
-For example, to remove the **Furnace Block Age** found in the [Genesis mod](https://www.curseforge.com/minecraft/mc-mods/genesis-official), create the file `data/genesis/age/blocks/furnace.json` and leave it empty.
+For example, to remove the **Furnace Block Age** found in the [Genesis mod](https://www.curseforge.com/minecraft/mc-mods/genesis-official), create the file `data/genesis/genesisframework/age/blocks/furnace.json` in your datapack and leave it empty.
